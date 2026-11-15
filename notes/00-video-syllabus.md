@@ -1,8 +1,10 @@
 # Video syllabus
 
-Source: [CompTIA Network+ full course, Paul Browning](https://www.youtube.com/watch?v=xmpYfyNmWbw) (about 23 hours). Times below are the chapter starts published with that video. A time link jumps straight to the module.
-
-Sections 1.0–5.0 were already in this repo. Sections 6.0–11.0 are the rest of the course.
+- **Source** — [CompTIA Network+ full course, Paul Browning](https://www.youtube.com/watch?v=xmpYfyNmWbw) (about 23 hours)
+  - Times below mark the chapter starts published with that video
+  - A time link jumps straight to the module
+- **Sections 1.0–5.0** already sat in this repo
+- **Sections 6.0–11.0** cover the rest of the course
 
 | Time | Module | Note |
 |---|---|---|
@@ -65,9 +67,8 @@ Sections 1.0–5.0 were already in this repo. Sections 6.0–11.0 are the rest o
 | [18:18:22](https://www.youtube.com/watch?v=xmpYfyNmWbw&t=65902s) | IPSec | [10.2](10.0-security/10.2-cryptography-and-ipsec.md) |
 | [18:32:08](https://www.youtube.com/watch?v=xmpYfyNmWbw&t=66728s) | Denial of service | [10.3](10.0-security/10.3-attacks-and-defense.md) |
 
-The video continues, in this order, through about 23:04. Those modules are written up without a published start time:
-
-Common networking attacks, threat mitigation, user education, advanced mitigation, policies, secure wireless, hardware tools, physical testing tools, software testing tools, high availability, SNMP/syslog/SIEM, web services, unified communications, virtualization, SDN, SAN, cloud, physical security, forensics, safety, wireless/copper/fiber/network issues, change management, IoT.
+- **Video** continues, in this order, through about 23:04
+- **Modules without a published start time** — Common networking attacks, threat mitigation, user education, advanced mitigation, policies, secure wireless, hardware tools, physical testing tools, software testing tools, high availability, SNMP/syslog/SIEM, web services, unified communications, virtualization, SDN, SAN, cloud, physical security, forensics, safety, wireless/copper/fiber/network issues, change management, IoT
 
 | Those modules | Note |
 |---|---|
@@ -79,8 +80,8 @@ Common networking attacks, threat mitigation, user education, advanced mitigatio
 | Web, UC, virtualization, SDN | [11.1](11.0-virtualization-cloud-iot/11.1-web-uc-virtualization.md) |
 | SAN, cloud, IoT | [11.2](11.0-virtualization-cloud-iot/11.2-san-cloud-iot.md) |
 
-Modules before 03:39:10 (theory, topologies, cables, devices) are sections [1.0](1.0-networking-fundamentals/1.1-theory-and-terminology.md) through [1.9](1.0-networking-fundamentals/1.9-advanced-devices.md). The published chapter list that was available starts at data transmissions.
-
-The current exam is **N10-009**. Topics that course does not teach on their own — spine-and-leaf, VXLAN, zero trust, SASE, cloud gateways, and disaster-recovery metrics — are in [12.0](12.0-n10-009/12.1-architectures-and-traffic.md).
-
-Practice past that exam — QUIC, EVPN, streaming telemetry, RPKI, ZTNA, MQTT, and the Purdue model — is in [13.0](13.0-current-practice/13.1-quic-and-macsec.md).
+- **Modules before 03:39:10** (theory, topologies, cables, devices) map to sections [1.0](1.0-networking-fundamentals/1.1-theory-and-terminology.md) through [1.9](1.0-networking-fundamentals/1.9-advanced-devices.md)
+  - Published chapter list available with the video starts at data transmissions
+- **Current exam** — **N10-009**
+  - Topics that course leaves untaught on their own — spine-and-leaf, VXLAN, zero trust, SASE, cloud gateways, and disaster-recovery metrics — live in [12.0](12.0-n10-009/12.1-architectures-and-traffic.md)
+- **Practice past that exam** — QUIC, EVPN, streaming telemetry, RPKI, ZTNA, MQTT, and the Purdue model — lives in [13.0](13.0-current-practice/13.1-quic-and-macsec.md)
