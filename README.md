@@ -128,6 +128,7 @@ Newer than the N10-009 objectives. Read these after 12.0.
 | 13.2 | [EVPN, BFD, microsegmentation](notes/13.0-current-practice/13.2-evpn-bfd-microsegmentation.md) | |
 | 13.3 | [Automation, RPKI, ZTNA](notes/13.0-current-practice/13.3-automation-rpki-ztna.md) | |
 | 13.4 | [Wireless, IoT, and OT](notes/13.0-current-practice/13.4-wireless-iot-and-ot.md) | |
+| 13.5 | [AI in operations](notes/13.0-current-practice/13.5-ai-in-operations.md) | |
 
 ## How to review
 

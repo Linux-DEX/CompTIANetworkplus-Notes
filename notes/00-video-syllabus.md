@@ -84,4 +84,4 @@
   - Published chapter list available with the video starts at data transmissions
 - **Current exam** — **N10-009**
   - Topics that course leaves untaught on their own — spine-and-leaf, VXLAN, zero trust, SASE, cloud gateways, and disaster-recovery metrics — live in [12.0](12.0-n10-009/12.1-architectures-and-traffic.md)
-- **Practice past that exam** — QUIC, EVPN, streaming telemetry, RPKI, ZTNA, MQTT, and the Purdue model — lives in [13.0](13.0-current-practice/13.1-quic-and-macsec.md)
+- **Practice past that exam** — QUIC, EVPN, streaming telemetry, RPKI, ZTNA, MQTT, the Purdue model, and AI in operations — lives in [13.0](13.0-current-practice/13.1-quic-and-macsec.md)
