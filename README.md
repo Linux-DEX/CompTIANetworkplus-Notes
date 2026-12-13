@@ -25,6 +25,8 @@ Each note is the long version. Each cheat sheet is the same material in one-line
 | 2.1 | [Data transmissions](notes/2.0-transmission-and-access/2.1-data-transmissions.md) | [2.0 sheet](cheat-sheets/2.0-transmission-and-access.md) |
 | 2.2 | [Media access](notes/2.0-transmission-and-access/2.2-media-access.md) | |
 | 2.3 | [Signaling](notes/2.0-transmission-and-access/2.3-signaling.md) | |
+| 2.4 | [Error detection and correction](notes/2.0-transmission-and-access/2.4-error-detection-and-correction.md) | |
+| 2.5 | [Delays, flow control, ARQ](notes/2.0-transmission-and-access/2.5-delays-and-flow-control.md) | |
 
 ## 3.0 Protocols and Services
 
